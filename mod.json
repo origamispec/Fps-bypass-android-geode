@@ -1,0 +1,16 @@
+{
+  "geode": "v5.11.2",
+  "gd": {
+    "android": "2.2081"
+  },
+  "id": "example.fps-bypasser-360",
+  "name": "FPS Bypasser 360 (Starter)",
+  "version": "v1.0.0",
+  "developer": "Local Project",
+  "description": "Android ARM64 starter project for experimenting with FPS-related Geode features.",
+  "tags": [
+    "gameplay",
+    "utility",
+    "performance"
+  ]
+}
